@@ -8,4 +8,7 @@
 // cari "h":
 // [8,3,9,2,5] // inputan harus number
 
-let input = [8,3,9,2,5]
+let input = [8,3,9,2,5]{
+    console.log(input[2])
+
+}
