@@ -11,16 +11,17 @@
 let input = [8,3,9,2,5]
     console.log(input[1]);
 
-    const arrayEmpty = new Array(2);
+    const arrayEmpty = new Array();
     if ([1] == false) {
   console.log("[1] == false");
 }
 
 
-if (new Boolean(true)) {
+if (new Array (true)) {
   console.log("This log is printed.");
 }
 
-if (new Boolean(false)) {
+if (new Array (false)) {
   console.log("Inputan harus number");
 }
+console.log("h")
