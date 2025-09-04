@@ -12,6 +12,7 @@ let input = [8,3,9,2,5]
     console.log(input[1]);
 
     const arrayEmpty = new Array(2);
-    console.log(ArrayEmpty[4]);
-    console.log(1 in ArrayEmpty);
+    if ([1] == false) {
+  console.log("[1] == false");
+}
 
